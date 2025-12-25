@@ -1,0 +1,96 @@
+﻿    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f2f2f2;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    form {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login {
+        width: 95%;
+        max-width: 800px;
+        height: 70vh;
+        display: flex;
+        box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .login .image-side {
+        flex: 2;
+        background-image: url('../mesimages/login.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .login .form-side {
+        flex: 1;
+        background: rgba(255,255,255,0.95);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 50px;
+        box-sizing: border-box;
+    }
+
+    .form-side h1 {
+        font-size: 36px;
+        color: #e74c3c;
+        margin-bottom: 30px;
+    }
+
+    .form-side > div {
+        width: 100%;
+        max-width: 350px;
+        margin-bottom: 20px;
+    }
+
+    .form-side label,
+    .form-side asp\:Label {
+        font-size: 18px;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .form-side input[type="text"],
+    .form-side input[type="password"],
+    .form-side asp\:TextBox {
+        width: 100%;
+        padding: 12px;
+        font-size: 18px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+    }
+
+    #btnLogin {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        background-color: #e74c3c;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    #btnLogin:hover {
+        background-color: #c0392b;
+        transform: scale(1.03);
+    }

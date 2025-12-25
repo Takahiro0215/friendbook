@@ -1,0 +1,95 @@
+﻿    body {
+        background-image: url(../mesimages/main.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    header {
+        width: 100%;
+        background: white;
+        padding: 15px 20px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: bold;
+        color: palevioletred;
+    }
+
+    .main-content {
+        margin-top: 120px;
+        height: calc(100vh - 120px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding-left: 40px;
+    }
+
+    .content-box {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: min(420px, 38%);
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.2);
+        padding: 40px 30px;
+        border-top-right-radius: 12px;
+        border-bottom-right-radius: 12px;
+        box-shadow: 4px 0 18px rgba(0,0,0,0.15);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        backdrop-filter: blur(2px);
+    }
+
+    .content-box input[type="submit"],
+    .content-box input[type="button"] {
+        padding: 12px 24px;
+        font-size: 16px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        cursor: pointer;
+        border: none;
+        background-color: #ffb300;
+        color: #fff;
+        transition: 0.2s;
+    }
+
+    .content-box input[type="submit"]:hover {
+        background-color: #1a5ccc;
+        transform: scale(1.03);
+    }
+
+
+    .separator {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        margin: 20px 0;
+        font-size: 25px;
+        color: #222;
+        width: 100%;
+        position: relative;
+        z-index: 2;
+    }
+
+    .separator::before,
+    .separator::after {
+        content: "";
+        flex: 1;
+        border-bottom: 2px solid #222;
+        margin: 0 10px;
+    }
+
+

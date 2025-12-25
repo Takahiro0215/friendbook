@@ -1,0 +1,87 @@
+﻿    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: auto;
+    }
+
+    body {
+        background-image: url(../mesimages/inscrire.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center top;
+        font-family: Arial, sans-serif;
+        padding-top: 0;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .content-box {
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.35);
+        padding: 25px 50px 40px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        backdrop-filter: blur(4px);
+        min-width: 350px;
+        max-width: 450px;
+        width: 100%;
+    }
+
+        .content-box > h1 {
+            margin: 0 0 25px 0;
+            color: #ff7f50;
+            font-size: 32px;
+            text-align: center;
+        }
+
+    form table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 10px;
+    }
+
+    form td {
+        padding: 5px 10px;
+        vertical-align: middle;
+    }
+
+    form input[type="text"],
+    form input[type="password"],
+    form input[type="date"],
+    form input[type="email"],
+    form input[type="number"] {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    form button,
+    form input[type="submit"],
+    form input[type="button"] {
+        padding: 10px 20px;
+        border-radius: 12px;
+        border: none;
+        background-color: #ff7f50;
+        color: white;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+        form button:hover,
+        form input[type="submit"]:hover,
+        form input[type="button"]:hover {
+            background-color: #e66f46;
+        }
+
+    #lblErreur {
+        margin-top: 15px;
+        text-align: center;
+        width: 100%;
+    }

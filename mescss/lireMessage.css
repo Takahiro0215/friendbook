@@ -1,0 +1,61 @@
+﻿    .container {
+        width: 800px;
+        margin: 40px auto;
+        padding: 20px;
+        background: #ffffff;
+        border: 2px solid #4A90A4;
+        border-radius: 10px;
+        font-family: Arial;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        border: 2px solid #4A90A4;
+    }
+
+        table tr {
+            border-bottom: 1px solid #dce8ee;
+        }
+
+            table tr:last-child {
+                border-bottom: none;
+            }
+
+    td.label {
+        font-weight: bold;
+        width: 150px;
+        color: #4A90A4;
+        padding: 12px 8px;
+        border-right: 1px solid #dce8ee;
+        background-color: #F2F7FA;
+    }
+
+    td.value {
+        padding: 12px 10px;
+        color: #333333;
+        background-color: white;
+    }
+
+    .btn-wrapper {
+        width: 800px;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .btn {
+        background-color: #4A90A4;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 22px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.2s ease;
+    }
+
+        .btn:hover {
+            background-color: #3A7F92;
+        }

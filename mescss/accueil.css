@@ -1,0 +1,67 @@
+﻿    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f8f8f8;
+    }
+
+    .accueil-container {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bienvenue {
+        font-size: 32px;
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 40px;
+    }
+
+    .menu-box {
+        background: white;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.15);
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 360px;
+    }
+
+    .btn-search {
+        background-color: #3498db;
+        color: white;
+    }
+
+    .btn-messages {
+        background-color: #27ae60;
+        color: white;
+    }
+
+    .btn-newmessage {
+        background-color: #9b59b6;
+        color: white;
+    }
+
+    .logout {
+        background-color: #c0392b;
+        color: white;
+    }
+
+    .menu-btn {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .menu-btn:hover {
+        opacity: 0.85;
+    }

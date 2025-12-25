@@ -1,0 +1,58 @@
+﻿    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background-color: #f5f5f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    .search-container {
+        width: 400px;
+        padding: 30px 40px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        text-align: left;
+    }
+
+        .search-container h1 {
+            text-align: center;
+            color: #b3002d;
+            margin-bottom: 25px;
+        }
+
+    .field {
+        margin-bottom: 20px;
+    }
+
+        .field label {
+            font-weight: bold;
+            color: #333;
+        }
+
+    .search-container select {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #aaa;
+        margin-top: 5px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #b3002d;
+        color: white;
+        font-size: 18px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    .btn:hover {
+        background-color: #8a0023;
+    }
